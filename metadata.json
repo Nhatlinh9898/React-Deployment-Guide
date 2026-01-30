@@ -1,0 +1,5 @@
+{
+  "name": "React Deployment Guide",
+  "description": "Một ứng dụng hướng dẫn tương tác giúp lập trình viên triển khai ứng dụng React lên môi trường production, tích hợp checklist và trợ lý AI Gemini để giải đáp thắc mắc về DevOps.",
+  "requestFramePermissions": []
+}
